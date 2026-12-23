@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+build/
+dist/
+*.log
+*.spec
+*.pyc
+.DS_Store
+Thumbs.db
+config.json
+ykt_headers.json
+test_ykt.py
+run_from_clip.py
+.env

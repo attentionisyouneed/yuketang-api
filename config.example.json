@@ -1,0 +1,18 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "api_key": "sk-ykt-local",
+    "min_interval_sec": 3.0,
+    "daily_limit": 80
+  },
+  "auth": {
+    "captured_at": "",
+    "headers": {},
+    "university_id": "",
+    "agent_id": "",
+    "classroom_id": "",
+    "conversation_id": null,
+    "agents": []
+  }
+}
